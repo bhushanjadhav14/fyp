@@ -1,0 +1,11 @@
+Machine Learning Introduction
+
+   Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computers to learn from data and make
+   predictions or decisions without being explicitly programmed for every task.
+   Machine Learning algorithms analyze historical data, identify patterns, learn relationships between variables, and
+   use the learned patterns to predict outcomes for new, unseen data.
+   It is widely used in image recognition, speech recognition, recommendation systems, fraud detection, medical diagnosis,
+   autonomous vehicles, and natural language processing.
+
+
+    
