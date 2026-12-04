@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Large datasets - keep locally, do not upload to GitHub
+/data/Excel_files/articles_translated.csv
+/data/Excel_files/kumbh_corpus.csv
+/data/Excel_files/kumbh_corpus_relabeled.csv
